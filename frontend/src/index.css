@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import "./styles/store.css" layer(components);
+
+@theme {
+    --font-sans: "DM Sans Variable", system-ui, sans-serif;
+    --font-display: "DM Serif Display", Georgia, serif;
+    --color-ink: #062f2f;
+    --color-ink-soft: #43615f;
+    --color-teal: #00807b;
+    --color-sea: #00706c;
+    --color-sea-dark: #005450;
+    --color-foam: #e2f6f4;
+    --color-tide: #c5ece8;
+    --color-line: #cfe4e2;
+    --color-coral: #d83314;
+    --color-coral-dark: #b52a0f;
+    --color-sand: #fff1bd;
+}
+
+@layer base {
+    body { @apply bg-white font-sans text-ink antialiased; }
+    /* One very long word must not widen the page. */
+    h1, h2, h3, main a, main p, main li, main nav span, footer a, dialog label, aside label { overflow-wrap: anywhere; }
+    h1, h2 { @apply font-display font-normal leading-[1.08] tracking-[-0.005em] text-balance; }
+    h3 { @apply font-semibold; }
+    button, select { @apply cursor-pointer; }
+    button:disabled { @apply cursor-not-allowed; }
+    :focus-visible { @apply outline-3 outline-offset-2 outline-ink; }
+}
+
+@layer components {
+    .btn-primary, .btn-dark, .btn-outline { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-2xl px-5 text-[0.9375rem] font-bold transition-colors disabled:opacity-50; }
+    .btn-primary { @apply bg-coral text-white hover:bg-coral-dark; }
+    .btn-dark { @apply bg-teal text-white hover:bg-sea-dark; }
+    .btn-outline { @apply border border-line bg-white text-ink hover:bg-foam; }
+    .input { @apply min-h-11 w-full rounded-xl border border-[#8fb0ad] bg-white px-3 text-base text-ink placeholder:text-ink-soft focus:border-teal focus:outline-3 focus:outline-offset-0 focus:outline-tide aria-invalid:border-coral; }
+    .card { @apply rounded-2xl border border-line bg-white; }
+    .container-page { @apply mx-auto w-full max-w-[98rem] px-4 sm:px-6 xl:px-8; }
+    .table-head { @apply border-b border-line bg-foam text-left text-xs font-semibold text-ink-soft; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, ::before, ::after { transition-duration: 0s !important; animation-duration: 0s !important; }
+}

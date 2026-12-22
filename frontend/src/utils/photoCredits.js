@@ -1,0 +1,20 @@
+// [file, product, photo title, author, licence, licence link, source]
+export const photoCredits = [
+    ["seer-fish", "Seer Fish Steaks", "A catch of Narrow-banded Spanish Mackerel", "Tristan Wang570", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "https://commons.wikimedia.org/wiki/File:A_catch_of_Narrow-banded_Spanish_Mackerel.jpg"],
+    ["white-pomfret", "White Pomfret", "White Pomfret", "Nithin bolar k", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "https://commons.wikimedia.org/wiki/File:White_Pomfret.JPG"],
+    ["red-snapper", "Red Snapper", "Huachinango - Antes (4374300060)", "Eneas De Troya", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/", "https://commons.wikimedia.org/wiki/File:Huachinango_-_Antes_(4374300060).jpg"],
+    ["mackerel", "Indian Mackerel", "Indian Mackere", "Nithin bolar k", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "https://commons.wikimedia.org/wiki/File:Indian_Mackere.JPG"],
+    ["sardine", "Oil Sardine", "Indian Oil Sardine", "Nithin bolar k", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/", "https://commons.wikimedia.org/wiki/File:Indian_Oil_Sardine.JPG"],
+    ["yellowfin-tuna", "Yellowfin Tuna", "Corte de atún-10", "Tamorlan", "CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/", "https://commons.wikimedia.org/wiki/File:Corte_de_at%C3%BAn-10.jpg"],
+    ["salmon-fillet", "Salmon Fillet", "Salmon2", "Tiia Monto", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/", "https://commons.wikimedia.org/wiki/File:Salmon2.jpg"],
+    ["rohu", "Rohu Curry Cut", "Rohu (Labeo rohita)", "Salil Kumar Mukherjee", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "https://commons.wikimedia.org/wiki/File:Rohu_(Labeo_rohita).jpg"],
+    ["catla", "Catla", "Catla fish displayed for sale at Boiddar Bazar, Sonargaon", "Salim Khandoker", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "https://commons.wikimedia.org/wiki/File:Catla_fish_displayed_for_sale_at_Boiddar_Bazar,_Sonargaon.jpg"],
+    ["tilapia", "Tilapia", "Pla thapthim", "Takeaway", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/", "https://commons.wikimedia.org/wiki/File:Pla_thapthim.jpg"],
+    ["tiger-prawns", "Tiger Prawns", "166 - gung lai sua (tiger prawn)", "Susan Slater", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "https://commons.wikimedia.org/wiki/File:166_-_gung_lai_sua_(tiger_prawn).jpg"],
+    ["white-prawns", "White Prawns", "Litopenaeus vannamei55", "Xufanc", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/", "https://commons.wikimedia.org/wiki/File:Litopenaeus_vannamei55.JPG"],
+    ["mud-crab", "Mud Crab", "200 - puu talay", "Susan Slater", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "https://commons.wikimedia.org/wiki/File:200_-_puu_talay.jpg"],
+    ["blue-swimmer-crab", "Blue Swimmer Crab", "Portunus pelagicus 111795301", "pavlaki1968", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/", "https://commons.wikimedia.org/wiki/File:Portunus_pelagicus_111795301.jpg"],
+    ["squid", "Whole Squid", "H-mart - fish department - Squid - 1", "Jarek Tuszyński", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "https://commons.wikimedia.org/wiki/File:H-mart_-_fish_department_-_Squid_-_1.JPG"],
+    ["green-mussels", "Green Mussels", "3 - hoi men puu", "Susan Slater", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/", "https://commons.wikimedia.org/wiki/File:3_-_hoi_men_puu.jpg"],
+    ["dried-anchovy", "Dried Anchovy", "Dried anchovies", "myllissa", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/", "https://commons.wikimedia.org/wiki/File:Dried_anchovies.jpg"],
+];
